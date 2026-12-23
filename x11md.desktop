@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=X11MD
+GenericName=X11 Markdown Reader
+Comment=Fast markdown reader
+Exec=x11md %f
+Terminal=false
+Icon=x11md
+Categories=Utility;
